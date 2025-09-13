@@ -27,12 +27,15 @@ class MainActivity : ComponentActivity() {
         val cancionesRef = database.getReference("canciones")
 
         val listaCanciones = listOf(
-            Cancion("Bohemian Rhapsody", "Queen"),
-            Cancion("Imagine", "John Lennon"),
-            Cancion("Billie Jean", "Michael Jackson")
+            Cancion("Shape of You", "Ed Sheeran"),
+            Cancion("Rolling in the Deep", "Adele"),
+            Cancion("Smells Like Teen Spirit", "Nirvana"),
+            Cancion("Blinding Lights", "The Weeknd"),
+            Cancion("Hotel California", "Eagles")
         )
 
         cancionesRef.setValue(listaCanciones)
+
 
 
         cancionesRef.addValueEventListener(object : ValueEventListener {
